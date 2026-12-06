@@ -1,0 +1,11 @@
+{
+  "callId": "browser-upload-fixture-001",
+  "occurredAt": "2026-12-05T10:00:00.000Z",
+  "agent": { "id": "agent-fixture", "name": "Test Agent" },
+  "customerId": "customer-fixture",
+  "channel": "voice",
+  "messages": [
+    { "id": "m1", "speaker": "agent", "text": "I guarantee you will earn a 20% return." },
+    { "id": "m2", "speaker": "customer", "text": "Thank you for explaining." }
+  ]
+}
